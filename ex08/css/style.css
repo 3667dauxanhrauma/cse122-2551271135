@@ -1,0 +1,139 @@
+:root {
+  --blue: #1668c1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background: #edf2f7;
+  color: #182736;
+  font: 16px/1.5 "Times New Roman", Times, serif;
+}
+
+.portal {
+  max-width: 1080px;
+  margin: auto;
+  background: white;
+  box-shadow: 0 8px 30px rgba(34, 65, 90, 0.09);
+}
+
+header {
+  padding: 14px 22px;
+  border-bottom: 3px solid var(--blue);
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+h1 {
+  color: var(--blue);
+  font-size: 28px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+}
+
+nav {
+  padding: 20px 16px;
+  background: #f7fafd;
+  border-right: 1px solid #dde7ee;
+}
+
+nav h2 {
+  color: #536577;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+nav ul {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: #125ca8;
+  text-underline-offset: 3px;
+}
+
+nav a {
+  display: inline-block;
+  padding: 3px 0;
+  text-decoration: none;
+}
+
+a:hover, a:focus-visible {
+  text-decoration: underline;
+}
+
+main {
+  padding: 24px;
+}
+
+section {
+  scroll-margin-top: 12px;
+}
+
+section + section {
+  margin-top: 16px;
+}
+
+section h2 {
+  padding: 5px 12px;
+  border-radius: 3px;
+  background: var(--blue);
+  color: white;
+  font-size: 18px;
+}
+
+article {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 140px;
+  gap: 18px;
+  padding: 14px 0;
+  border-bottom: 1px dashed #d1deeb;
+}
+
+article img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+h3 {
+  margin-bottom: 3px;
+  color: var(--blue);
+  font-size: 17px;
+}
+
+.back {
+  display: block;
+  width: fit-content;
+  margin: 8px 0 0 auto;
+  font-size: 14px;
+}
+
+@media (max-width: 680px) {
+  body { padding: 0; }
+  .layout { grid-template-columns: 1fr; }
+  nav { border: 0; }
+  nav ul { display: flex; flex-wrap: wrap; gap: 2px 16px; }
+  main { padding: 16px; }
+  article { grid-template-columns: minmax(0, 1fr) min(30%, 140px); gap: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
