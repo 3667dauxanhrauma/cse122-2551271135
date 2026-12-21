@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>In lịch theo ngày, tháng, năm</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main aria-label="Tra cứu lịch">
+    <div class="calendar" aria-live="polite" aria-atomic="true">
+      <div id="year"></div>
+      <div id="month"></div>
+      <div id="day"></div>
+      <div id="weekday"></div>
+    </div>
+    <p id="greeting"></p>
+    <form>
+      <label>Ngày<input type="number" name="day" min="1" max="31" required></label>
+      <label>Tháng<input type="number" name="month" min="1" max="12" required></label>
+      <label>Năm<input type="number" name="year" min="1" max="9999" required></label>
+      <button type="submit">In lịch</button>
+    </form>
+    <p id="error" role="alert"></p>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
