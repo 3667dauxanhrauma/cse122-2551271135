@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bảng giá khoá học</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Bảng giá khoá học</h1>
+      <p>Chọn gói phù hợp với nhu cầu học tập của bạn.</p>
+    </header>
+    <div class="plans">
+      <article class="plan">
+        <span>CƠ BẢN</span>
+        <h2>Starter</h2>
+        <p class="price">0<small> đ</small></p>
+        <ul>
+          <li>12 bài HTML/CSS</li>
+          <li>Video hướng dẫn</li>
+          <li>Hỗ trợ qua email</li>
+        </ul>
+        <button type="button" popovertarget="starter">Bắt đầu</button>
+        <div popover id="starter">
+          <h2>Gói Starter · 0 đ</h2>
+          <p>Đây là bảng giá minh họa. Gói Starter gồm 12 bài HTML/CSS, Video hướng dẫn, Hỗ trợ qua email.</p>
+          <button type="button" popovertarget="starter" popovertargetaction="hide">Đóng</button>
+        </div>
+      </article>
+      <article class="plan hot">
+        <span>PHỔ BIẾN NHẤT</span>
+        <h2>Pro</h2>
+        <p class="price">499<small> k/tháng</small></p>
+        <ul>
+          <li>30 bài HTML/CSS/JS</li>
+          <li>Bootstrap 6</li>
+          <li>Chấm bài + phản hồi</li>
+          <li>Hỗ trợ 1-1</li>
+        </ul>
+        <button type="button" popovertarget="pro">Đăng ký ngay</button>
+        <div popover id="pro">
+          <h2>Gói Pro · 499 k/tháng</h2>
+          <p>Đây là bảng giá minh họa. Gói Pro gồm 30 bài HTML/CSS/JS, Bootstrap 6, Chấm bài + phản hồi, Hỗ trợ 1-1.</p>
+          <button type="button" popovertarget="pro" popovertargetaction="hide">Đóng</button>
+        </div>
+      </article>
+      <article class="plan">
+        <span>NÂNG CAO</span>
+        <h2>Team</h2>
+        <p class="price">1.2<small> tr/tháng</small></p>
+        <ul>
+          <li>Mọi quyền lợi gói Pro</li>
+          <li>Dự án nhóm</li>
+          <li>Mentor riêng</li>
+        </ul>
+        <button type="button" popovertarget="team">Liên hệ</button>
+        <div popover id="team">
+          <h2>Gói Team · 1.2 tr/tháng</h2>
+          <p>Đây là bảng giá minh họa. Gói Team gồm Mọi quyền lợi gói Pro, Dự án nhóm, Mentor riêng.</p>
+          <button type="button" popovertarget="team" popovertargetaction="hide">Đóng</button>
+        </div>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
