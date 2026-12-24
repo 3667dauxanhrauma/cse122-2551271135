@@ -1,0 +1,65 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 16px/1.5 Arial, sans-serif;
+  color: #192639;
+}
+
+h1, h2, p {
+  margin: 0;
+}
+
+body {
+  background: #f3f4f6;
+}
+
+main {
+  max-width: 410px;
+  margin: 48px auto;
+  padding: 16px;
+  text-align: center;
+}
+
+time {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 12px;
+  border-radius: 10px;
+  background: #000;
+  box-shadow: 0 8px 24px #0002;
+}
+
+time img {
+  height: min(52px, 13vw);
+  width: auto;
+}
+
+.colon {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+
+}
+#greeting {
+  margin: 20px auto;
+  padding: 12px;
+  border-radius: 8px;
+  background: white;
+  color: #c62828;
+  font: bold 24px "Times New Roman", serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .colon {
+    animation: none;
+  }
+
+}
