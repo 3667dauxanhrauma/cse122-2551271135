@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hiệu ứng ảnh hoa hồng</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <svg width="0" height="0" aria-hidden="true">
+      <defs>
+        <filter id="song">
+          <feTurbulence type="fractalNoise" baseFrequency="0.01 0.05" numOctaves="2" result="noise"/>
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="30" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+      </defs>
+    </svg>
+    <figure>
+      <img src="images/rose.gif" alt="Hoa hồng">
+      <figcaption>Special For You</figcaption>
+    </figure>
+    <div class="controls" role="radiogroup" aria-label="Hiệu ứng ảnh">
+      <label><input id="gray" type="radio" name="effect" checked><span>Gray</span></label>
+      <label><input id="xray" type="radio" name="effect"><span>Xray</span></label>
+      <label><input id="invert" type="radio" name="effect"><span>Invert</span></label>
+      <label><input id="flip-h" type="radio" name="effect"><span>Flip H</span></label>
+      <label><input id="flip-v" type="radio" name="effect"><span>Flip V</span></label>
+      <label><input id="glow" type="radio" name="effect"><span>Glow</span></label>
+      <label><input id="shadow" type="radio" name="effect"><span>Shadow</span></label>
+      <label><input id="bold-shadow" type="radio" name="effect"><span>Bold Shadow</span></label>
+      <label><input id="dropshadow" type="radio" name="effect"><span>DropShadow</span></label>
+      <label><input id="blur" type="radio" name="effect"><span>Blur</span></label>
+      <label><input id="wave" type="radio" name="effect"><span>Wave</span></label>
+      <label><input id="mask" type="radio" name="effect"><span>Mask</span></label>
+      <label><input id="alpha" type="radio" name="effect"><span>Alpha</span></label>
+    </div>
+  </main>
+</body>
+</html>
